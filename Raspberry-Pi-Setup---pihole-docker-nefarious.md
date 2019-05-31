@@ -16,4 +16,37 @@ mkdir -p /home/pi/jackett-config
 mkdir -p /home/pi/jackett-blackhole
 mkdir -p /home/pi/radarr-movies
 mkdir -p /home/pi/radarr-config
+
+docker create --name=transmission \
+-v /home/pi/transmission-config:/config \
+-v /media/downloads:/downloads \
+-v /home/pi/watch:/watch \
+-e PGID=1000 -e PUID=1000 \
+-e TZ=Europe/London \
+-p 9091:9091 -p 51413:51413 \
+-p 51413:51413/udp \
+--restart unless-stopped \
+lsioarmhf/transmission
+
+
+docker create \
+  --name=jackett \
+  -e PUID=1000 \
+  -e PGID=1000 \
+  -e TZ=Europe/London \
+  -p 9117:9117 \
+  -v /home/pi/jackett-config:/config \
+  -v /home/pi/jackett-blackhole:/downloads \
+  --restart unless-stopped \
+  linuxserver/jackett:v0.11.1-ls12
+
+  docker create \
+  --name=radarr \
+    -v /home/pi/radarr-movies:/config \
+    -v /media/downloads:/downloads \
+    -v /home/pi/radarr-movies:/movies \
+    -e PGID=1000 -e PUID=1000  \
+    -e TZ=Europe/London \
+    -p 7878:7878 \
+  lsioarmhf/radarr
 ```
