@@ -14,8 +14,9 @@ mkdir -p /home/pi/transmission-config
 mkdir -p /home/pi/watch
 mkdir -p /home/pi/jackett-config
 mkdir -p /home/pi/jackett-blackhole
-mkdir -p /home/pi/radarr-movies
-mkdir -p /home/pi/radarr-config
+mkdir -p /home/osmc/radarr-movies
+mkdir -p /home/osmc/radarr-config
+mkdir -p /home/osmc/sonarr-config:/config 
 
 docker create --name=transmission \
 -v /home/pi/transmission-config:/config \
@@ -49,4 +50,18 @@ docker create \
     -e TZ=Europe/London \
     -p 7878:7878 \
   lsioarmhf/radarr
+
+docker create \
+  --name=sonarr \
+  -e PUID=1000 \
+  -e PGID=1000 \
+  -e TZ=Europe/London \
+  -p 8989:8989 \
+  -v /home/osmc/sonarr-config:/config \
+  -v /mnt/downloads:/tv \
+  -v /mnt/downloads:/downloads \
+  --restart unless-stopped \
+  linuxserver/sonarr
 ```
+
+Setting hostnames (i.e. osmc.local) - edit pihole /etc/hosts
