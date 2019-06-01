@@ -19,15 +19,15 @@ mkdir -p /home/osmc/radarr-config
 mkdir -p /home/osmc/sonarr-config:/config 
 
 docker create --name=transmission \
--v /home/pi/transmission-config:/config \
--v /media/downloads:/downloads \
--v /home/pi/watch:/watch \
+-v /home/osmc/transmission-config:/config \
+-v /mnt/downloads:/downloads \
+-v /home/osmc/watch:/watch \
 -e PGID=1000 -e PUID=1000 \
 -e TZ=Europe/London \
 -p 9091:9091 -p 51413:51413 \
 -p 51413:51413/udp \
 --restart unless-stopped \
-lsioarmhf/transmission
+linuxserver/transmission
 
 
 docker create \
@@ -44,12 +44,12 @@ docker create \
   docker create \
   --name=radarr \
     -v /home/pi/radarr-movies:/config \
-    -v /media/downloads:/downloads \
+    -v /mnt/downloads:/downloads \
     -v /home/pi/radarr-movies:/movies \
     -e PGID=1000 -e PUID=1000  \
     -e TZ=Europe/London \
     -p 7878:7878 \
-  lsioarmhf/radarr
+  linuxserver/radarr
 
 docker create \
   --name=sonarr \
@@ -63,5 +63,7 @@ docker create \
   --restart unless-stopped \
   linuxserver/sonarr
 ```
+
+Sonarr/Radarr to Transmission - use IP address 172.17.0.1 to get the docker host
 
 Setting hostnames (i.e. osmc.local) - edit pihole /etc/hosts
