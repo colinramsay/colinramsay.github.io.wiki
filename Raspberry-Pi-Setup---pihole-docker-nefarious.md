@@ -38,7 +38,7 @@ docker create \
   -v /home/pi/jackett-config:/config \
   -v /home/pi/jackett-blackhole:/downloads \
   --restart unless-stopped \
-  linuxserver/jackett:v0.11.1-ls12
+  linuxserver/jackett
 
   docker create \
   --name=radarr \
