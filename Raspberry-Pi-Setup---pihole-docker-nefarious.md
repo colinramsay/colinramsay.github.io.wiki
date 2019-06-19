@@ -65,5 +65,8 @@ docker create \
 ```
 
 Sonarr/Radarr to Transmission - use IP address 172.17.0.1 to get the docker host
+OR if using dockercompose, use service name as host name.
+
+
 
 Setting hostnames (i.e. osmc.local) - edit pihole /etc/hosts
