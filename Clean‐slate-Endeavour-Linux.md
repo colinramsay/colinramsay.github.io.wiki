@@ -19,6 +19,7 @@ podman-compose
 nvm
 zsh
 antigen # zsh plugins
+postgresql-libs # pgql - postgres client
 ```
 
 # Configs to copy
