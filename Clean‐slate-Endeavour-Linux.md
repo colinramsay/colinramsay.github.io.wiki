@@ -13,4 +13,5 @@ ln -s /mnt/biglindata ~/projects
 ```
 aconfmgr
 openvpn
+filezilla
 ```
