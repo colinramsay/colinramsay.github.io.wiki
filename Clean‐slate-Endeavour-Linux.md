@@ -21,6 +21,7 @@ zsh
 antigen # zsh plugins
 postgresql-libs # pgql - postgres client
 dbeaver
+mackup # backup dotfiles
 ```
 
 # Configs to copy
