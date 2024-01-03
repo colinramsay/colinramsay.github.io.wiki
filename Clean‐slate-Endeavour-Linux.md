@@ -11,9 +11,12 @@ ln -s /mnt/biglindata ~/projects
 # Packages to install
 
 ```
-aconfmgr
 openvpn
 filezilla
+podman
+podman-docker # docker compat
+podman-compose 
+nvm
 ```
 
 # Configs to copy
