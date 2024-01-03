@@ -15,3 +15,9 @@ aconfmgr
 openvpn
 filezilla
 ```
+
+# Configs to copy
+
+- FF userchrome
+- Filezilla connections
+- DBeaver connections
