@@ -27,5 +27,5 @@ mackup # backup dotfiles
 # Configs to copy
 
 - FF userchrome
-- Filezilla connections
-- DBeaver connections
+- ~~Filezilla connections~~ (done with mackup)
+- ~~DBeaver connections~~ (done with mackup)
