@@ -17,6 +17,8 @@ podman
 podman-docker # docker compat
 podman-compose 
 nvm
+zsh
+antigen # zsh plugins
 ```
 
 # Configs to copy
