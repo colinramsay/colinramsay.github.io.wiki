@@ -1,4 +1,14 @@
-Packages to install:
+= fstab Mounts & Symlinks
+
+```
+UUID=51b8764a-92e2-4cee-91d8-7d1d4d57fe7d /mnt/biglindata       ext4    rw,relatime
+```
+
+```
+ln -s /mnt/biglindata ~/projects
+```
+
+= Packages to install
 
 ```
 aconfmgr
