@@ -20,6 +20,7 @@ nvm
 zsh
 antigen # zsh plugins
 postgresql-libs # pgql - postgres client
+dbeaver
 ```
 
 # Configs to copy
