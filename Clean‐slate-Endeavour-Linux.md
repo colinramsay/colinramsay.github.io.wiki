@@ -29,5 +29,18 @@ libreoffice-fresh
 # Configs to copy
 
 - FF userchrome
+
+```
+/* hides the title bar */
+#titlebar {
+  visibility: collapse;
+}
+
+/* hides the sidebar */
+#sidebar-header {
+  visibility: collapse !important;
+} 
+```
+
 - ~~Filezilla connections~~ (done with mackup)
 - ~~DBeaver connections~~ (done with mackup)
