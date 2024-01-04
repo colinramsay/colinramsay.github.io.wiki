@@ -23,6 +23,7 @@ postgresql-libs # pgql - postgres client
 dbeaver
 mackup # backup dotfiles
 emote # for emojis - Mod+Shift+d in i3 config
+libreoffice-fresh
 ```
 
 # Configs to copy
