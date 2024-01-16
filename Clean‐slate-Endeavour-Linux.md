@@ -25,7 +25,8 @@ mackup # backup dotfiles
 emote # for emojis - Mod+Shift+d in i3 config
 libreoffice-fresh
 flyctl
-remmina (+rdp extension tbd)
+remmina
+remmina-plugin-rdesktop
 flameshot
 ```
 
@@ -44,6 +45,6 @@ flameshot
   visibility: collapse !important;
 } 
 ```
-
+- Remmina connections
 - ~~Filezilla connections~~ (done with mackup)
 - ~~DBeaver connections~~ (done with mackup)
