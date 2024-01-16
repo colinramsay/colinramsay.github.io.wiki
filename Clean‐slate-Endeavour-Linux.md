@@ -24,6 +24,9 @@ dbeaver
 mackup # backup dotfiles
 emote # for emojis - Mod+Shift+d in i3 config
 libreoffice-fresh
+flyctl
+remmina (+rdp extension tbd)
+flameshot
 ```
 
 # Configs to copy
