@@ -28,6 +28,7 @@ flyctl
 remmina
 remmina-plugin-rdesktop
 flameshot
+local-by-flywheel-bin
 ```
 
 # Configs to copy
