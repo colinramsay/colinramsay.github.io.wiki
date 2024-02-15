@@ -27,8 +27,12 @@ libreoffice-fresh
 flyctl
 remmina
 remmina-plugin-rdesktop
+freerdp # required to RDP
 flameshot
 local-by-flywheel-bin
+chromium
+visual-studio-code-bin
+php # useful for quick scripts
 ```
 
 # Configs to copy
